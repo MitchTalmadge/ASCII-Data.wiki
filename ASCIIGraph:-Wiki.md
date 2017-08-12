@@ -1,5 +1,3 @@
-# ASCIIGraph: Wiki
-
 [![GitHub license](https://img.shields.io/badge/license-Apache%202-blue.svg)](https://raw.githubusercontent.com/mitchtalmadge/asciigraph/master/LICENSE)
 [![Build Status](https://travis-ci.org/MitchTalmadge/ASCIIGraph.svg?branch=master)](https://travis-ci.org/MitchTalmadge/ASCIIGraph)
 [![GitHub issues](https://img.shields.io/github/issues/mitchtalmadge/asciigraph.svg)](https://github.com/mitchtalmadge/asciigraph/issues)
