@@ -1,5 +1,3 @@
-# Introduction
-
 Graphs are simply large Strings. Use the `ASCIIGraph` class to configure the graph, 
 and `plot()` to convert it to a String.
 
@@ -13,24 +11,3 @@ The most simple example might be:
 ```java
 ASCIIGraph.fromSeries(new double[] { 1.0, 2.0, 3.0 }).plot()
 ```
-
-# Example: Sin Wave
-## Code
-```java
-public class Example {
-    public static void main(String... args) {
-        
-        // The series should be an array of doubles.
-        double[] sinWaveSeries = new double[120];
-        
-        // Calculate the Sin Wave.
-        for (int i = 0; i < sinWaveSeries.length; i++)
-            sinWaveSeries[i] = 15 * Math.sin(i * ((Math.PI * 4) / sinWaveSeries.length));
-        
-        // Plot and output the graph.
-        System.out.println(ASCIIGraph.fromSeries(sinWaveSeries).withNumRows(15).plot());
-    }
-}
-```
-## Output
-![Basic Example Graph](http://i.imgur.com/uiyYMfP.png) 
