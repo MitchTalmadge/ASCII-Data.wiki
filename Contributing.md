@@ -1,7 +1,7 @@
 # Guidelines
 Want to help this library grow? I'd love your help. Please follow these guidelines when contributing:
 
-- This repository closely follows the [git-flow](https://danielkummer.github.io/git-flow-cheatsheet/) workflow. Please brush up on this, as Pull Requests which do not follow the workflow may be rejected. _Not to mention, git-flow is popular and will benefit you in other projects as well. :)_
+- This repository closely follows the [git-flow](http://nvie.com/posts/a-successful-git-branching-model/) workflow. Please brush up on this, as Pull Requests which do not follow the workflow may be rejected. _Not to mention, git-flow is popular and will benefit you in other projects as well. :)_
 - Please [open an issue first](https://github.com/MitchTalmadge/ASCIIGraph/issues), or comment on an existing issue. Don't just start coding without letting me know and expect me to accept it.
 
 ## New Features
