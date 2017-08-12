@@ -6,6 +6,8 @@
 
 * [Options](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Options)
 
+* [Example: Sin Wave](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Example:-Sin-Wave)
+
 **[Help](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Help)**
 
 **[Contributing](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Contributing)**
