@@ -9,5 +9,9 @@ To use the `ASCIIGraph` class, first call the static method `ASCIIGraph#fromSeri
 The most simple example might be: 
 
 ```java
-ASCIIGraph.fromSeries(new double[] { 1.0, 2.0, 3.0 }).plot()
+ASCIIGraph.fromSeries(new double[] { 1.0, 2.0, 3.0 }).plot();
 ```
+
+![Output](http://i.imgur.com/p0pBytX.png)
+
+As you can see, there's not much to show on the graph. Try adding more data!
