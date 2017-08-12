@@ -1,0 +1,1 @@
+Please [make an issue](https://github.com/MitchTalmadge/ASCIIGraph/issues) for help. Describe the issue as clearly as possible.
