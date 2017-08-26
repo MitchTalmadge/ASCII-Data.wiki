@@ -2,7 +2,9 @@
 
 **[Installation](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Installation)**
 
-**[Getting Started](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Getting-Started)**
+**ASCIIGraph**
+
+* **[Getting Started](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Getting-Started)**
 
 * [Options](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Options)
 
