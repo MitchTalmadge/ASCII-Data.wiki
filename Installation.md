@@ -1,4 +1,4 @@
-Installing ASCIIGraph is easy. Just use your favorite Java dependency management tool!
+Installing ASCII-Data is easy. Just use your favorite Java dependency management tool!
 
 # Dependency Management Snippets
 ## Maven
