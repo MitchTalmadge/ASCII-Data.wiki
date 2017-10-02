@@ -1,6 +1,6 @@
-**[Home](https://github.com/MitchTalmadge/ASCIIGraph/wiki)**
+**[Home](https://github.com/MitchTalmadge/ASCII-Data/wiki)**
 
-**[Installation](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Installation)**
+**[Installation](https://github.com/MitchTalmadge/ASCII-Data/wiki/Installation)**
 
 **ASCIIGraph**
 
@@ -14,6 +14,6 @@
 
 * [Getting Started](https://github.com/MitchTalmadge/ASCII-Data/wiki/ASCIITable-%7C-Getting-Started)
 
-**[Help](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Help)**
+**[Help](https://github.com/MitchTalmadge/ASCII-Data/wiki/Help)**
 
-**[Contributing](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Contributing)**
+**[Contributing](https://github.com/MitchTalmadge/ASCII-Data/wiki/Contributing)**
