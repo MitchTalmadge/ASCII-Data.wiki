@@ -1,4 +1,3 @@
-# Guidelines
 Want to help this library grow? I'd love your help. Please follow these guidelines when contributing:
 
 - This repository closely follows the [git-flow](http://nvie.com/posts/a-successful-git-branching-model/) workflow. Please brush up on this, as Pull Requests which do not follow the workflow may be rejected. _Not to mention, git-flow is popular and will benefit you in other projects as well. :)_
