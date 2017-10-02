@@ -6,13 +6,13 @@ Installing ASCII-Data is easy. Just use your favorite Java dependency management
 <dependency>
     <groupId>com.mitchtalmadge</groupId>
     <artifactId>ascii-data</artifactId>
-    <version>1.1.0</version>
+    <version>1.2.0</version>
 </dependency>
 ```
 
 ## Gradle
 ```
-compile 'com.mitchtalmadge:ascii-data:1.1.0'
+compile 'com.mitchtalmadge:ascii-data:1.2.0'
 ```
 ## Other: SBT, Ivy, Grape, etc.
 
