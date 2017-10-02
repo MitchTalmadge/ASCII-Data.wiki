@@ -12,7 +12,7 @@
 
 **ASCIITable**
 
-* WIP
+* [Getting Started](https://github.com/MitchTalmadge/ASCII-Data/wiki/Getting-Started-with-ASCIITable)
 
 **[Help](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Help)**
 
