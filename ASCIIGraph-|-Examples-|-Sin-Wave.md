@@ -1,6 +1,6 @@
 This shows an example of plotting a sin wave using ASCIIGraph.
 
-# Code
+## Code
 ```java
 public class Example {
     public static void main(String... args) {
@@ -17,5 +17,5 @@ public class Example {
     }
 }
 ```
-# Output
+## Output
 ![Basic Example Graph](http://i.imgur.com/uiyYMfP.png) 
