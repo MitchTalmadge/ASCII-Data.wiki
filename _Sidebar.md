@@ -6,7 +6,7 @@
 
 * [Getting Started](https://github.com/MitchTalmadge/ASCII-Data/wiki/Getting-Started-with-ASCIIGraph)
 
-* [Options](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Options)
+* [Options](https://github.com/MitchTalmadge/ASCII-Data/wiki/ASCIIGraph-%7C-Options)
 
 * [Example: Sin Wave](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Example:-Sin-Wave)
 
