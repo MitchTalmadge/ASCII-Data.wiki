@@ -14,6 +14,8 @@
 
 * [Getting Started](https://github.com/MitchTalmadge/ASCII-Data/wiki/ASCIITable-%7C-Getting-Started)
 
+* [Options](https://github.com/MitchTalmadge/ASCII-Data/wiki/ASCIITable-%7C-Options)
+
 **[Help](https://github.com/MitchTalmadge/ASCII-Data/wiki/Help)**
 
 **[Contributing](https://github.com/MitchTalmadge/ASCII-Data/wiki/Guidelines-for-Contributing)**
