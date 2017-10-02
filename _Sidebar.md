@@ -16,4 +16,4 @@
 
 **[Help](https://github.com/MitchTalmadge/ASCII-Data/wiki/Help)**
 
-**[Contributing](https://github.com/MitchTalmadge/ASCII-Data/wiki/Contributing)**
+**[Contributing](https://github.com/MitchTalmadge/ASCII-Data/wiki/Guidelines-for-Contributing)**
