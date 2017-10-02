@@ -4,7 +4,7 @@
 
 **ASCIIGraph**
 
-* [Getting Started](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Getting-Started)
+* [Getting Started](https://github.com/MitchTalmadge/ASCII-Data/wiki/Getting-Started-with-ASCIIGraph)
 
 * [Options](https://github.com/MitchTalmadge/ASCIIGraph/wiki/Options)
 
