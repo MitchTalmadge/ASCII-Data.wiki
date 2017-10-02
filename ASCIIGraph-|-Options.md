@@ -1,8 +1,6 @@
-# Introduction
-
 You can modify certain properties of the graph to change its appearance. These can be configured in-line like everything else, and can even be changed after plotting the graph if you want to make more graphs based on the same data with different configurations.
 
-## Number of Rows
+# Number of Rows
 Use the method `ASCIIGraph#withNumRows(int)` to change the number of rows on the graph.
 By default, the library will choose the number of rows by incrementing between the minimum and maximum values in steps of 1.
 
@@ -32,7 +30,7 @@ ASCIIGraph
 
 ![3 Rows](http://i.imgur.com/eLIAkuv.png?1) 
 
-## Tick Formatting
+# Tick Formatting
 
 You can adjust the appearance of the tick marks (the numbers on the side of the axis) in two ways.
 
