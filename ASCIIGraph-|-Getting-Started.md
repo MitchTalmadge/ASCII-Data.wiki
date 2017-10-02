@@ -1,8 +1,12 @@
+# Introduction
+
 Graphs are simply large Strings. Use the `ASCIIGraph` class to configure the graph, 
 and `plot()` to convert it to a String.
 
-The first thing you need to do when using ASCIIGraph is to ensure that your data is in the form of a `double` array.
+When using ASCIIGraph, ensure that your data is in the form of a `double` array.
 The **index** of the array corresponds to the **value on the x axis**, and the **value at the index** corresponds to the **value on the y axis**.
+
+## Usage
 
 To use the `ASCIIGraph` class, first call the static method `ASCIIGraph#fromSeries(double[])`. This creates an `ASCIIGraph` instance which you can configure in-line. Once configured, simply call the `ASCIIGraph#plot()` method, which returns the graph as a `String`. 
 
