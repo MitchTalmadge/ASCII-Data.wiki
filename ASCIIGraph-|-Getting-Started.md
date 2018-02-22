@@ -2,7 +2,7 @@ Graphs are simply large Strings. Use the `ASCIIGraph` class to configure the gra
 and `plot()` to convert it to a String.
 
 When using ASCIIGraph, ensure that your data is in the form of a `double` array.
-The **index** of the array corresponds to the **value on the x axis**, and the **value at the index** corresponds to the **value on the y axis**.
+The **index** of the array corresponds to the **value on the x axis**, and the **value at the index** corresponds to the **value on the y axis**. For example, `data[10] = 15.0` would correspond to the coordinates (10, 15.0).
 
 ## Usage
 
