@@ -27,7 +27,7 @@ ASCIITable.fromData(headers, data).withTableFormat(new ASCIITableFormat()).toStr
 ![Output of ASCIITableFormat](https://i.imgur.com/zBHS7rI.png)
 
 ## Null Values
-When you intentionally or accidentally pass a null value into a table, it will be replaced with an empty string by default. This behavior can be changed by using the `withNullValue(String)` method, as such:
+When you intentionally or accidentally pass a null value into a table, it will be displayed as an empty string by default. This behavior can be changed by using the `withNullValue(String)` method, as such:
 
 ```
 ASCIITable.fromData(headers, data).withNullValue("null!").toString();
