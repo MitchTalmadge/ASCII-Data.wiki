@@ -26,6 +26,18 @@ ASCIITable.fromData(headers, data).withTableFormat(new ASCIITableFormat()).toStr
 ``` 
 ![Output of ASCIITableFormat](https://i.imgur.com/zBHS7rI.png)
 
+## Column Text Alignment
+Entire columns can be aligned left or right via the `ASCIITable#alignColumn(int column, Align align)` method.
+The column number is 0 based and starts on the left side of the table. The options for `Align` are `Align.LEFT` and `Align.RIGHT`. 
+
+For example:
+
+```
+ASCIITable.fromData(headers, data).alignColumn(2, Align.RIGHT).toString();
+```
+
+![Output of alignColumn](https://i.imgur.com/kFPjtiq.png)
+
 ## Null Values
 When you intentionally or accidentally pass a null value into a table, it will be displayed as an empty string by default. This behavior can be changed by using the `withNullValue(String)` method, as such:
 
